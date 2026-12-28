@@ -55,8 +55,8 @@ function NavBar() {
         <nav ref={navRef} className="sticky top-0 z-50 w-full bg-gradient-to-r from-[#1d1a3a] via-[#322a5c] to-[#1d2f5e] text-white">
             <div className="relative z-10 mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 pb-4 pt-3">
                 <Link to="/" onClick={close} className="flex items-center gap-2 text-lg font-bold sm:text-xl">
-                    <img src="/newlogo.png" alt="BookingDotCom" className="h-10 w-10" />
-                    MyBooking.com
+                    <img src="/Logo.png" alt="Yatrivo" className="h-10 w-10" />
+                    Yatrivo
                 </Link>
 
                 {!isAuthPage && (

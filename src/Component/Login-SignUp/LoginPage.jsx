@@ -60,10 +60,6 @@ export default function AdminLogin() {
     setError('')
     try {
       sessionStorage.removeItem("admin-token")
-      // const payload = {
-      //   ...(isEmail ? { email:email } : { username:email }),
-      //   ...(useSecretNumber ? { secert_code: UserForm.password } : { password: UserForm.password }),
-      // };
       const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
       const payload = {
@@ -117,8 +113,8 @@ export default function AdminLogin() {
           animate={still ? {} : { y: [0, -10, 0] }} transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}>
           <motion.form onSubmit={submit}
             initial={still ? false : { opacity: 0, rotateY: 35, x: 80 }}
-            animate={{ opacity: 1, rotateY: 0, x: status === 'error' && !still ? [0, -14, 14, -8, 8, 0] : 0 }}
             transition={{ duration: 0.6 }}
+            animate={{ opacity: 1, rotateY: 0, x: status === 'error' && !still ? [0, -14, 14, -8, 8, 0] : 0 }}
             className="rounded-[2rem] border border-white/60 bg-white/30 p-3 shadow-2xl sm:p-4 backdrop-blur-xl">
             {/* destination sign */}
             <div role="status" className="mx-3 rounded-2xl bg-black/85 px-3 py-2 text-center font-mono text-lg font-bold text-amber-400 [text-shadow:0_0_8px_#f59e0b]">
@@ -127,7 +123,7 @@ export default function AdminLogin() {
 
             {/* windshield */}
             <div className="mt-3 space-y-3 rounded-2xl border-4 border-[#292447] bg-white/60 p-4 backdrop-blur-md">
-              <h1 className="text-center text-lg font-black text-[#292447]">MyBooking.com · {theme.title}</h1>
+              <h1 className="text-center text-lg font-black text-[#292447]">Yatrivo · {theme.title}</h1>
               <div className="grid grid-cols-2 gap-1 rounded-xl bg-[#292447]/15 p-1">
                 {[['password', 'Password'], ['secret', 'Secret number']].map(([key, label]) => (
                   <button key={key} type="button" aria-pressed={method === key} onClick={() => switchTo(key)}

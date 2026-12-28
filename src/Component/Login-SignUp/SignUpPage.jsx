@@ -110,7 +110,7 @@ export default function Signup({ onSuccess, onLoginClick }) {
     <div style={{ '--accent': accent }} className="min-h-screen w-full p-3 text-left text-white sm:p-6">
       <div className="mx-auto max-w-4xl space-y-4">
         <header className={`${glass} p-5 text-center`}>
-          <p className="text-3xl font-extrabold">BookingDotCom</p>
+          <p className="text-3xl font-extrabold">Yatrivo</p>
           <p className="text-slate-200">Create your admin account</p>
           <ol className="mx-auto mt-4 flex max-w-md items-center justify-between" aria-label="Progress">
             {stepNames.map((name, i) => (

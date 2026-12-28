@@ -180,7 +180,7 @@ export default function BookTicketModal({ onClose, onBooked }) {
       amount: order.amount, // paise
       currency: order.currency,
       order_id: order.orderId,
-      name: 'MyBooking.com',
+      name: 'Yatrivo',
       description: 'Bus Ticket Booking',
       prefill: { name: passengers[0].name, email: extra.email, contact: mobileno },
       modal: {
