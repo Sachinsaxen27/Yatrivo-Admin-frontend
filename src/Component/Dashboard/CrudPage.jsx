@@ -33,7 +33,7 @@ const EmptyState = ({ title, message, actionLabel, onAction, actionClass }) => (
 const emptyText = {
   bus: ['No buses available', 'There are no buses in your fleet yet. Add a bus to see it listed here.'],
   route: ['No routes available', 'There are no routes set up yet. Add a route to see it listed here.'],
-  crew: ['No crew members available', 'There are no drivers or conductors yet. Add a crew member to see them listed here.'],
+  crew: ['No team members available', 'There are no drivers or conductors yet. Add a team member to see them listed here.'],
 };
 
 // Turns a crew record from the API into the values the user form expects.

@@ -57,12 +57,12 @@ export default function TransportDashboard({ type, config, onLogout }) {
         <p className="mb-4 px-3 text-2xl font-bold">{config.title}</p>
         {['Dashboard', ...Object.keys(pages), 'Personal info'].map((p) => (
           <button key={p} onClick={() => { setPage(p); setOpen(false); }} aria-current={p === page ? 'page' : undefined}
-            className={`block w-full rounded-lg px-3 py-2 text-left transition ${p === page ? 'translate-x-1 shadow-lg bg-[var(--accent)] font-bold text-slate-900' : 'hover:bg-white/10'}`}>{p}</button>
+            className={`block w-full rounded-lg px-3 py-2 text-left transition ${p === page ? 'translate-x-1 shadow-lg bg-(--accent) font-bold text-slate-900' : 'hover:bg-white/10'}`}>{p}</button>
         ))}
         {onLogout && <button className={`${btn} mt-4 w-full`} onClick={onLogout}>Log out</button>}
       </nav>
       <main className="min-w-0 flex-1 space-y-4">
-        <h1 className={`${glass} px-5 py-3 text-2xl font-bold`}>{me?.AdminPanel}-{page}</h1>
+        <h1 className={`${glass} px-5 py-3 text-2xl font-bold`}>{(me?.AdminPanel).toLowerCase().replace(/\b\w/g, char => char.toUpperCase())}-{page}</h1>
         {page === 'Dashboard' && (<>
           <section className={`${glass} grid items-center p-5 md:grid-cols-2`}>
             <div>
@@ -77,7 +77,7 @@ export default function TransportDashboard({ type, config, onLogout }) {
               <Tilt key={k} tiltMaxAngleX={15} tiltMaxAngleY={15} scale={1.04} glareEnable glareMaxOpacity={0.25}>
                 <button onClick={() => setPage(k)} className={`${glass} w-full p-5 text-left`}>
                   <span className="text-slate-200">{label}</span>
-                  <b className="block text-4xl text-[var(--accent)]">{count(k, v)}</b>
+                  <b className="block text-4xl text-(--accent)">{count(k, v)}</b>
                 </button>
               </Tilt>
             ))}
